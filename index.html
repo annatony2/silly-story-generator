@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ Silly Story Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>✨ Generate Silly Story <span>Story Generator</span></h1>
+        
+        <div class="form-group">
+            <label for="customname">Enter protagonist name:</label>
+            <input id="customname" type="text" placeholder="Bob" maxlength="20">
+        </div>
+
+        <div class="form-group radio-group">
+            <label>
+                <input id="us" type="radio" name="ukus" value="us" checked>
+                <span>US (Fahrenheit/Pounds)</span>
+            </label>
+            <label>
+                <input id="uk" type="radio" name="ukus" value="uk">
+                <span>UK (Celsius/Stone)</span>
+            </label>
+        </div>
+
+        <button class="randomize">✨ Generate Silly Story</button>
+
+        <div class="story-container hidden" id="storyBox">
+            <p class="story"></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
